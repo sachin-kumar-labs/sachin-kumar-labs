@@ -1,7 +1,7 @@
 # 💫 Hi 👋, I'm Sachin Kumar
 **An Aspiring SOC Analyst || Cybersecurity Enthusiast || BCA Student from India**
 
-Email Me 👉 ✉️ **sachinkumar620003@gmail.com** For Collaboration/Projects or Anything Else. 😊
+Email Me 👉 ✉️  For Collaboration/Projects or Anything Else. 😊
 
 - 🔭 **I’m currently working on:** LogsTracker – Log Analysis & Security Event Detection Platform
 - 🌱 **I’m currently learning:** Cybersecurity, Linux, Python, Splunk & Microsoft Azure

@@ -13,9 +13,15 @@ Email Me 👉 ✉️ **sachinkumar620003@gmail.com** For Collaboration/Projects 
 - ⚡ **Fun fact:** I Love Technology, Cybersecurity & Building Real-World Projects!
 
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/sachin kumar) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sachinn.official45) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sachin kumar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sachinkumar620003@gmail.com) 
 
+## 🌐 Socials:
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachin-kumarlinked/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-C11111?logo=tryhackme&logoColor=white)](https://tryhackme.com/p/sachinkumar47552)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?logo=x&logoColor=white)](https://x.com/Sachin_Soc)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/sachinn.official45?fqnt=MTlxb3VwZjNuMmVsbg==)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/share/19pE8YV1qd/)
+[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:sachinkumar620003@gmail.com)
 <!-- Snake Game Repo View -->
 
 <div align="center">

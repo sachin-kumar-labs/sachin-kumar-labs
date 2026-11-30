@@ -8,7 +8,7 @@ Email Me 👉 ✉️  For Collaboration/Projects or Anything Else. 😊
 - 👯 **I’m looking to collaborate on:** Cybersecurity & SOC-related Projects
 - 🤔 **I’m looking for help with:** SIEM Tools, Threat Detection & Real-World Security Operations
 - 💬 **Ask me about:** Python, Log Analysis, Cybersecurity Fundamentals
-- 📫 **How to reach me:** sachinkumar620003@gmail.com
+- 📫 **How to reach me:** sachinkumar47552@gmail.com
 - 😄 **Pronouns:** Hey Sachin
 - ⚡ **Fun fact:** I Love Technology, Cybersecurity & Building Real-World Projects!
 
@@ -21,7 +21,7 @@ Email Me 👉 ✉️  For Collaboration/Projects or Anything Else. 😊
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?logo=x&logoColor=white)](https://x.com/Sachin_Soc)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/sachinn.official45?fqnt=MTlxb3VwZjNuMmVsbg==)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/share/19pE8YV1qd/)
-[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:sachinkumar620003@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:sachinkumar47552@gmail.com)
 <!-- Snake Game Repo View -->
 
 <div align="center">
